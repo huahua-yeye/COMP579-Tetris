@@ -1,0 +1,6 @@
+gymnasium[atari]>=0.29.0
+ale-py>=0.9.0
+numpy>=1.24.0
+torch>=2.0.0
+wandb>=0.16.0
+rliable>=1.0.0
